@@ -1,0 +1,53 @@
+# Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+gradle/wrapper/gradle-wrapper.jar
+
+# Android
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+google-services.json
+secrets/
+*.env
+!.env.example
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Kotlin/JS/Wasm
+node_modules/
+kotlin-js-store/
+*.klib
+
+# Python (OTP-сервис)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Supabase
+supabase/.temp/
+supabase/.branches/
+
+# Логи и дампы
+*.log
+*.hprof
+hs_err_pid*.log
+
+# ОС
+.DS_Store
